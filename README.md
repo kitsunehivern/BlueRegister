@@ -1,5 +1,7 @@
 # BlueRegister
 
+[English](README.md) | [Tiếng Việt](README.vi.md)
+
 BlueRegister is a browser extension designed to automate course registration on the HCMUS portal **specifically for the APCS program**.
 
 ## Features
