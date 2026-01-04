@@ -1,0 +1,16 @@
+{
+    "manifest_version": 3,
+    "name": "BlueRegister",
+    "version": "0.0.1",
+    "description": "Automate course registration on the HCMUS portal",
+    "host_permissions": ["https://portal.ctdb.hcmus.edu.vn/*"],
+    "content_scripts": [
+        {
+            "matches": [
+                "https://portal.ctdb.hcmus.edu.vn/dang-ky-hoc-phan/sinh-vien-apcs*"
+            ],
+            "js": ["content.js"],
+            "run_at": "document_idle"
+        }
+    ]
+}
